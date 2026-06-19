@@ -1,5 +1,7 @@
 For illustration purposes, we will use the `9.0.1` release of Valkey.
 
+The same workflow applies for `valkey-ldap` (Launchpad repo: https://git.launchpad.net/valkey-ldap)
+
 ## Launchpad Release Workflow
 
 To release a new version of Valkey to [Launchpad](https://git.launchpad.net/valkey/), follow these steps:
